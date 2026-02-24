@@ -1,0 +1,175 @@
+.container1{
+    margin: 0%;
+    width: 400px;
+    padding: 0px 0px 0px 0px;
+    background-color:rgb(240, 237, 233);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    
+}
+.table1{
+    width: 350px;
+    height: 400px;
+    padding: 20px 0px  15px 0px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    gap: 5px;
+    position: relative;
+   
+}
+.box1{
+
+    border: 2px solid rgb(217, 204, 204);
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+}
+.box2{
+    
+    border: 1px solid rgb(217, 204, 204);
+     background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.box3{
+    border: 1px solid rgb(217, 204, 204);
+     background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.box4{
+    border: 1px solid rgb(217, 204, 204);
+     background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+img{
+    position: absolute;
+    width: 100px;
+    height: 130px;
+    padding: 15px;
+}
+
+.sub{
+    position: absolute;
+    bottom: 15px;
+    left:10px;
+    padding: 0px;
+    margin: 10px 0px;
+   
+    
+}
+.sub1{
+    position: absolute;
+    bottom: 5px;
+    padding: 0px;
+    margin: 0px;
+    left: 10px;
+    color: green;
+}
+.nav{
+    
+    display: flex;
+    align-items: center;
+    padding: 20px 0px 10px 0px;
+      
+}
+.nav>h4{
+    margin: 0px;
+    position: absolute;
+    top:15px;
+    left:25px;
+    font-family:sans-serif;
+}
+.nav>span{
+    position: absolute;
+    right: 20px;
+    color: white;
+   padding:1px 4px 1px 5px;
+   background-color: blue;
+   border-radius: 50%;
+   top: 15px;
+}
+
+.container{
+    width: 1160px;
+    z-index: -1;
+    padding: 10px;
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    background-color: rgb(232, 234, 233);
+}
+.shop{
+    width: 400px;
+    margin: 0px;
+    padding: 0px;
+}
+.image{
+    position: absolute;
+    
+    padding-left: 0px;
+    width: 370px;
+    height: 463px;
+    top: 5px;
+    left: 460pxpx; 
+    z-index: 0;  
+}
+
+.text{
+    position: absolute;
+    width: 400px;
+    top: 100px;
+}
+.text1{
+    position: absolute;
+    padding: 10px 30px;
+    margin: 0px;
+
+}
+.text2{
+    position: absolute;
+    top: 25px;
+    padding: 15px 30px;
+    margin: 0px;
+}
+.para1{
+    
+    position: absolute;
+    padding: 10px 30px;
+    margin: 0px;
+    top: 70px;
+}
+.para2{
+    position: absolute;
+    padding: 10px 30px;
+    margin: 0px;
+    top: 90px;
+}
+.btn{
+    position: absolute;
+   margin: 10px 30px;
+    top: 130px;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(30, 45, 45);
+    color: white;
+    
+}
+.btn>span{
+    padding: 5px;
+    background-color: rgb(30, 45, 45);
+}
